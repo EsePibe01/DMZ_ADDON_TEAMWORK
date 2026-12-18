@@ -1,0 +1,21 @@
+# Gradle & Build outputs
+.gradle/
+build/
+out/
+run/
+logs/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Local DMZ dependency jar (keep RECORDATORIO.txt)
+libs/*.jar
+
+# OS files
+.DS_Store
+Thumbs.db
