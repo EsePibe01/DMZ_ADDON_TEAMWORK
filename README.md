@@ -37,7 +37,7 @@ Addon cooperativo para **DragonMineZ** (Minecraft Forge `1.20.1`) diseñado para
   * **Alertas tácticas:** aviso y baliza 3D cuando un compañero inicia la reanimación nativa de World Boss (`isCastingRevive`), y alerta discreta si pierde su transformación en plena raid (`FormChangeEvent`).
 * **Esferas del Dragón, Radar y Dragones (`DragonSummonedEvent` y `DragonRadarItem`):**
   * **En Party:** aviso exacto al recoger una Esfera con conteo **`X/7`** compartido entre los inventarios de la Party, celebración anti-spam al completar `7/7` indicando el set (**Tierra**, **Namek** o **Daima**), pulso compartido al usar el Radar del Dragón y coordenadas exactas al invocar al dragón.
-  * **Fuera de Party (inmersión):** los jugadores que busquen Esferas (llevando Radar o alguna Esfera) reciben **rumores anónimos e imprecisos** de dirección y distancia aproximada (sin revelar nombres); al invocar a un dragón, toda la dimensión recibe un aviso anónimo y un **pulso ambiental en el borde del HUD** con color único por dragón (esmeralda para Shenlong, turquesa para Porunga, dorado para Super Shenlong y carmesí para Porunga de Daima).
+  * **Fuera de Party (inmersión):** los jugadores que busquen Esferas (llevando Radar o alguna Esfera) reciben **rumores anónimos e imprecisos** de dirección y distancia aproximada (sin revelar nombres); al invocar a un dragón, toda la dimensión recibe un aviso anónimo y un **pulso ambiental en el borde del HUD** con color único por dragón (esmeralda para Shenlong, turquesa para Porunga, y carmesí para Porunga de Daima).
 * **Sagas y Misiones en Party:** alertas discretas con deduplicación al iniciar, completar o fallar misiones (`QuestStartEvent`, `QuestCompletedEvent`, `QuestFailEvent`).
 
 ---
